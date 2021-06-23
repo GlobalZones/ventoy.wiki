@@ -1,0 +1,4 @@
+Welcome to the Ventoy wiki!
+
+* [[Boot Disk – Guide for Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/boot-disk/]]
+
